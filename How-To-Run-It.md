@@ -9,4 +9,6 @@ Step 4: Enjoy
 
 
 More Information:
-[README](https://github.com/JesseHoekema/ascii-os/blob/main/README.md)
+1. [README](https://github.com/JesseHoekema/ascii-os/blob/main/README.md)
+2. [Wiki](https://github.com/JesseHoekema/ascii-os/wiki)
+3. Help Center In The Os
