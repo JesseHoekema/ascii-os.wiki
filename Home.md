@@ -1,4 +1,4 @@
-# Welcome to the ascii-os wiki!
+# Welcome to the Ascii Os wiki!
 Newest Posts:
 * [can i set-a own password](https://github.com/JesseHoekema/ascii-os/wiki/can-i-set-a-own-password)
 * [How To Close A App](https://github.com/JesseHoekema/ascii-os/wiki/How-To-Close-A-App)
