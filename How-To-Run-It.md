@@ -1,0 +1,1 @@
+Read [The README](https://github.com/JesseHoekema/ascii-os/blob/main/README.md)
