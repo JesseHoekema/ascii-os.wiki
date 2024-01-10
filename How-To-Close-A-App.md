@@ -1,0 +1,1 @@
+simple type `close` in the terminal
