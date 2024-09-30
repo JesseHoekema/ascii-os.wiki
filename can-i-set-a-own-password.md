@@ -1,6 +1,7 @@
-### No
-you cannot set a own password!
+### Yes
+You can set it in the install wizard if you first install it.
 
+You cannnot reset or change your password at the moment.
 We will test if we can do it check this recently for updates
 ***
 More Information:
